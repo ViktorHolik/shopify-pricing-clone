@@ -1,0 +1,842 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: Inter, sans-serif;
+  overflow-x: hidden;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 85%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.left-side-header {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.shopify-logo {
+  height: 40px;
+  margin-right: 2rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+li {
+  list-style-type: none;
+}
+
+li a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+li a:hover {
+  color: #666;
+}
+
+header button {
+  font-size: 15px;
+  background-color: black;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+header button:hover {
+  background-color: #333;
+}
+
+.right-side-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.right-side-header p {
+  cursor: pointer;
+  font-weight: 500;
+  white-space: nowrap; /* belangrijk */
+  display: flex;
+  align-items: center;
+}
+
+.right-side-header p:hover {
+  color: #666;
+}
+
+.hamburger {
+  display: none;
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: black;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+#start-mobile {
+  display: none;
+}
+
+.gradient {
+  background: radial-gradient(
+      90% 70% at top left,
+      #E1FAF6 0%,
+      #E3F7FB 50%,
+      #E0F6FA 100%
+    ),
+    radial-gradient(
+      50% 50% at bottom right,
+      rgba(225, 250, 246, 0.4) 0%,
+      transparent 100%
+    );
+  padding: 2rem 0 4rem;
+}
+
+/* Hero section*/
+.wrapper {
+    width: 400px;
+    max-width: 100%;
+    position: relative;
+}
+.wrapper input {
+    background: white;
+    border-radius: 50px;
+    padding: 1rem 2rem;
+    width: 100%;
+    color: black;
+}
+.wrapper button {
+    background: black;
+    color: white;
+    border-radius: 50px;
+    aspect-ratio: 1;
+    height: 80%;
+    position: absolute;
+    top: 10%;
+    right: 5px;
+    white-space: nowrap;
+    padding: 0 1rem;
+    cursor: pointer;
+}
+
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2.5rem;
+}
+
+.hero-content .pp{
+    font-size: 1.5rem;
+}
+
+.hero-content h1{
+    font-size: 2.2rem;
+    font-weight: 100;
+}
+
+.hero-content .pp2{
+    font-size: 1.2rem;
+    width: 85%;
+    color: #666;
+}
+
+.hero-content .pp3{
+    font-size: 0.8rem;
+    width: 82%;
+    color: #666;
+}
+
+/* Pricing */
+
+section.second-section{
+    background-color: white;
+    padding-top: 1.2rem;
+}
+
+.wrapper-price-plans {
+  display: flex;
+  justify-content: center;
+  padding: 0.4rem;
+  background-color: white;
+  border-radius: 50px;
+  width: fit-content;
+  margin: 2rem auto;
+  border: #49F292 solid 1.75px;
+}
+
+.price-btn {
+  background: transparent;
+  border: none;
+  font-weight: 500;
+  padding: 0.5rem 1.5rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background-color 0.5s ease, color 0.3s ease;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  color: #333;
+}
+
+.price-btn:hover {
+  background-color: lightgray;
+}
+
+.price-btn.active {
+  background-color: black;
+  color: white;
+}
+
+/* Pricing options */
+
+.plans-options-content {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 100%;
+  margin: 2rem auto;
+  font-family: Inter, sans-serif;
+}
+
+.plans-buttons {
+  display: flex;
+  justify-content: space-between;
+ 
+}
+
+.plans-button {
+  flex: 1;
+  padding: 1rem;
+  background-color: white;
+  border: none;
+  border-right: 1px solid #ddd;
+  font-weight: 500;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.plans-button:last-child {
+  border-right: none;
+}
+
+.plans-button.active {
+  background-color: #f7f7f7;
+  border-top: 3px solid #00e58b;
+}
+
+ #plus.active{
+  border-top: 3px solid #0070f3;
+}
+
+
+.plans-label {
+  background-color: #00e58b;
+  color: black;
+  text-align: center;
+  padding: 0.5rem;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.price-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.card-label{
+    background-color: #00e58b;
+    display: none;
+}
+
+.basicandpromo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; /* fix voor inconsistentie */
+  min-height: 60px; /* of gewenste hoogte voor balans */
+}
+.card { display: none; }
+.card.active { display: block;   display: flex;
+  flex-direction: column;}
+
+.basicandpromo .mostPopular {
+  display: none;
+  background-color: #00e58b;
+  border-radius: 20px;
+  padding: 0.2rem 0.7rem;
+  white-space: nowrap;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+#mostPopularBadge {
+  display: block;
+}
+
+.startingAt{
+  color: #666;
+}
+.section-title{
+font-weight: 550;
+
+}
+
+.subtitle {
+  margin-bottom: 0;
+}
+
+.subtitlePromo{
+  display: flex;
+  flex-direction: column;
+}
+.subtitlepromo h3{
+  font-size: 1.75rem;
+  font-weight: 500;
+}
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.features-list li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: gray;
+  font-size: 0.95rem;
+}
+
+.features-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: gray;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+
+.section-title{
+  margin-bottom: 0.5rem;
+}
+
+.try-button {
+  width: 100%;
+  background: black;
+  color: white;
+  padding: 1rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+ 
+}
+
+
+
+.price {
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.price span {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.section-title{
+  margin-top: 0.7rem;
+  margin-bottom: 0.7rem;
+}
+
+.features {
+  border-top: 1px solid #ddd;
+
+}
+.full-list-features {
+  width: 100%;
+}
+
+.full-list-features button{
+  width: 100%;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.3rem;
+  background-color: transparent;
+  border-color: #666;
+  padding: 1rem;
+  border-right: none;
+  border-left: none;
+ border: #666 0.8px solid;
+}
+
+#disclaimer{
+  text-align: center;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  margin-left: 2rem;
+  margin-right: 2rem;
+  color: #666;
+
+
+}
+
+.compare-button{
+  display: none;
+}
+/* Cards2 STYLE */
+
+.carousel-container {
+  margin-top: 0.5rem;
+  overflow: hidden;
+}
+
+.carousel {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 1rem;
+  padding: 1rem 0;
+}
+
+.card2 {
+  flex: 0 0 85%;
+  scroll-snap-align: center;
+  background-color: white;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.card2 img {
+  height: 50px;
+  margin-bottom: 1rem;
+}
+
+.card2 h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.card2 p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: #ccc;
+  border-radius: 50%;
+}
+
+.dot.active {
+  background-color: #333;
+}
+
+
+.card2 img{
+  height: 70px;
+}
+
+.third-section h1{
+text-align: center;
+margin-top: 3rem;
+font-size: 2rem;
+font-weight: 500;
+}
+
+  .fourth-section{
+    margin-top: 3rem;
+    background: linear-gradient(to bottom, #f4fafe 0%, rgba(249, 254, 255, 0) 100%);
+
+  }
+
+  .fourth-section h1{
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 500;
+    margin-bottom: 3rem;
+    padding-top: 3rem;
+
+  }
+  
+  .cards3-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+    gap: 1rem;
+  }
+  .card3{
+    border: #333 0.8px solid;
+    width: 90%;
+    border-radius: 20px;
+  }
+
+  .card3top{
+    background-color: #00e58b;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.7rem;
+  }
+
+  .card3-text{
+    margin-top: 1rem;
+  }
+  .card3-text h3{
+    padding: 0.5rem;
+    font-weight: 500;
+  }
+ .card3-text p{
+    padding: 0.5rem;
+ }
+  
+  .card3-button button{
+    font-size: 1rem;
+    border-radius: 20px;
+    padding: 0.6rem;
+    margin: 1rem 0.5rem;
+    color: white;
+    background-color: black;
+  }
+
+  .fifth-section{
+    margin-top: 3rem;
+  }
+
+  .fifth-section h1{
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 500;
+    margin-bottom: 3rem;
+    padding-top: 3rem;
+ 
+  }
+  .fifth-section #hr2{
+    margin-bottom: 3rem;
+  }
+
+/* MOBILE STYLE */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+    margin: 0 auto;
+  }
+
+  .left-side-header {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .shopify-logo {
+    height: 40px;
+    margin-right: 0;
+  }
+
+  .hamburger {
+    display: block;
+    order: 3;
+  }
+
+  .right-side-header {
+    display: none;
+  }
+
+  #start-mobile {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: underline;
+    color: black;
+    cursor: pointer;
+    white-space: nowrap;
+    height: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  nav {
+    width: 100%;
+    order: 4;
+    margin-top: 1rem;
+  }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background-color: white;
+    width: 100%;
+    padding: 1rem 0;
+    gap: 1rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-top: 1px solid #eee;
+    position: relative;
+  }
+
+  nav ul.active {
+    display: flex;
+  }
+
+  nav ul li {
+    padding: 0.5rem 0;
+  }
+
+  nav ul li a {
+    font-size: 16px;
+  }
+
+  .pandburger {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1rem;
+  }
+
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+    
+  }
+
+  .wrapper button {
+    position: static;
+    width: 100%;
+    aspect-ratio: auto;
+    height: auto;
+    padding: 1rem;
+    margin-top: 0.5rem;
+  }
+
+  .wrapper input {
+    width: 100%;
+  }
+}
+
+  #card4Label{
+    background-color: #0070f3;
+    color: white;
+  }
+  
+
+
+@media (min-width: 768px) {
+
+  
+  .hero-content {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 3rem;
+  }
+  .basicandpromo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    min-height: 60px; /* This ensures consistent height across all cards */
+  }
+  .hero-content h1 {
+    font-size: 3rem;
+  }
+  .wrapper {
+    flex-direction: row;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .wrapper input {
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    width: 100%;
+  }
+
+  .wrapper button {
+    position: absolute;
+    right: 5px;
+    top: 10%;
+    height: 80%;
+    aspect-ratio: 1;
+    padding: 0 1.5rem;
+  }
+
+  .plans-buttons{
+    display: none;
+  }
+
+
+   .card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid gray;
+    border-radius: 20px;
+    min-height: 700px;
+  }
+
+
+  .features {
+  flex-grow: 1;
+}
+
+ .card > *:not(.card-label, .try-button) {
+    padding: 0 1rem 1rem;
+  }
+
+   .cards-content {
+    display: flex;
+    gap: 1rem;
+    width: 90%;
+    justify-content: center;
+    align-items: flex-end;   /* bottom‑align all cards */
+    margin: 0 auto;
+  }
+  .card-label{
+    display: block;
+    margin-bottom: 1rem;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    padding: 0.7rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+.try-button {
+  margin-top: auto;
+  margin-bottom: 2rem;
+  margin-inline: 1rem;
+  width: calc(100% - 2rem);
+}
+
+.plans-label{
+  display: none;
+}
+
+
+.plans-options-content {
+  border: none;
+}
+
+
+.subtitle{
+  white-space: nowrap;
+}
+.features {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex-grow: 1;
+  border-top: 1px solid #eee;
+  padding: 1rem 0;
+  gap: 0.6rem; 
+}
+
+.full-list-features{
+  display: none;
+}
+
+.compare-button{
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 2rem;
+  border-radius: 30px;
+  padding: 0.7rem;
+  font-size: 1.3rem;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+  .carousel {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    overflow-x: visible; /* scroll uit */
+    scroll-snap-type: none; /* scroll snapping uit */
+    padding: 2rem 0;
+  }
+
+  .card2 {
+    flex: 0 0 calc(20% - 1rem); /* ongeveer 5 kaarten per rij */
+    max-width: 250px;
+  }
+
+  .dots {
+    display: none; /* dots verbergen */
+  }
+
+  .third-section h1{
+    font-size: 3rem;
+  }
+
+  .cards3-content{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 2rem;
+    gap: 1rem;
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .logos-content{
+      display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  }
+
+
+}
